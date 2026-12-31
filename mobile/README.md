@@ -10,4 +10,3 @@ WeFit Android Appplication built with Flutterr
 - user profiles
 
 ## Development
-Flutter + Dart
