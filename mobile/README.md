@@ -1,6 +1,6 @@
 # WeFit Mobile
 
-WeFit Android Appplication built with Flutterr
+WeFit Android Appplication built with Flutter
 
 ## Features
 - Fitness tracking
@@ -10,3 +10,4 @@ WeFit Android Appplication built with Flutterr
 - user profiles
 
 ## Development
+Flutter + Darts
